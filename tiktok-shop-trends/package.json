@@ -1,0 +1,38 @@
+{
+  "name": "tiktok-shop-trends",
+  "version": "1.0.0",
+  "description": "A data library that aggregates trending information from TikTok Shop based on purchases and reviews.",
+  "main": "src/backend/server.ts",
+  "scripts": {
+    "start": "ts-node src/backend/server.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "cors": "^2.8.5",
+    "axios": "^0.21.1",
+    "mongoose": "^5.10.9",
+    "socket.io": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-node": "^9.1.1",
+    "jest": "^26.6.3",
+    "eslint": "^7.11.0",
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.14.0",
+    "@typescript-eslint/eslint-plugin": "^4.11.0",
+    "@typescript-eslint/parser": "^4.11.0"
+  },
+  "keywords": [
+    "TikTok",
+    "Shop",
+    "Trends",
+    "Data Aggregation",
+    "Real-time"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
