@@ -34,7 +34,7 @@ tiktok-shop-trends
 ## Getting Started
 1. Clone the repository:
    ```
-   git clone https://github.com/yourusername/tiktok-shop-trends.git
+   git clone https://github.com/santlab/tiktok-shop-trends.git
    ```
 2. Navigate to the project directory:
    ```
